@@ -8,14 +8,14 @@ animals = ['dog', 'cat', 'elephant', 'tiger', 'rabbit', 'dolphin', 'eagle', 'gir
 shuffle(people)
 shuffle(plants)
 shuffle(animals)
-def st(f):
+def time_br(f):
     def w(*a):
         t = time.perf_counter()
         r = f(*a)
         print(f"Время: {time.perf_counter()-t:.6f} с")
         return r
     return w
-@st
+@time_br
 def exponential_search(lst, target):
     if not lst:
         return "This target doesn't exist"
